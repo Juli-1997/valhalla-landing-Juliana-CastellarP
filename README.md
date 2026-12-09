@@ -101,6 +101,11 @@ El desarrollo de este proyecto permitió fortalecer conocimientos relacionados c
 - Control de versiones mediante Git y GitHub.
 
 ## Estado del proyecto
+celular
+![Vista previa del proyecto](./assets/img/celular.png)
+
+computador
+![Vista previa del proyecto](./assets/img/computador.png)
 
 La página cuenta con sus principales secciones visuales e interactivas. La sección de precios, la conexión de los formularios a un servicio real y las pruebas finales de accesibilidad y adaptación a dispositivos quedan como posibles mejoras.
 
