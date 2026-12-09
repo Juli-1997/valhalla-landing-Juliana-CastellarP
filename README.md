@@ -78,11 +78,9 @@ Durante el desarrollo se incorporaron elementos orientados a mejorar la accesibi
 
 ## Ejecución del proyecto
 
-1. Clonar o descargar el repositorio de GitHub.
+1. Clonar el repositorio de GitHub.
 2. Abrir la carpeta del proyecto en Visual Studio Code.
 3. Abrir el archivo `index.html` desde el navegador o utilizar la extensión Live Server.
-
-No es necesario instalar dependencias, ya que Tailwind CSS se incorpora mediante CDN. Se requiere conexión a internet para cargar este recurso y Google Fonts.
 
 ## Uso de inteligencia artificial
 
@@ -113,4 +111,4 @@ La página cuenta con sus principales secciones visuales e interactivas. La secc
 
 Proyecto desarrollado con fines académicos como parte del proceso de formación en desarrollo de software.
 
-**Valhalla — 2026.**
+**Valhalla — 2026.Jul**
