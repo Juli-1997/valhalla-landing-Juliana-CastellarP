@@ -10,6 +10,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: "#0D121C",
+            surface: "#1C2333",
+            footer: "#1E293B",
+            accent: "#D6F98A",
+            muted: "#8A93A6",
+            text : "#FFFFFF",
+            "on-accent": "#0D121C"
+          },
+          borderRadius: { pill: "999px", card: "24px" },
+          fontFamily: { sans: ["Inter", "sans-serif"] }
+        }
+      }
+    };
+    </script>
 </head>
 
 <body>
