@@ -231,9 +231,30 @@ nav a:first-child, nav a:hover { color: var(--color-accent); }
 /*Creación de carrusel*/
 /* Estilo de las tarjetas */
 .testimonial {
-    background-color: #1C2333;
-    color: white;
-    transition: background-color 0.5s, color 0.5s;
+    background-color: #242F3D;
+    color: #eae5e5;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Texto de las tarjetas inactivas */
+.testimonial p {
+    color: #fbf8f8;
+    transition: color 0.5s ease;
+}
+
+/* Fondo de la tarjeta seleccionada */
+#slide1:checked ~ div .card-1,
+#slide2:checked ~ div .card-2,
+#slide3:checked ~ div .card-3 {
+    background-color: #D6F98A;
+    color: #0D121C;
+}
+
+/* Texto de la tarjeta seleccionada */
+#slide1:checked ~ div .card-1 p,
+#slide2:checked ~ div .card-2 p,
+#slide3:checked ~ div .card-3 p {
+    color: #0D121C;
 }
 
 /* Flechas de navegación */
