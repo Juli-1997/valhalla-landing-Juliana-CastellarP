@@ -389,14 +389,38 @@
 
 
         <!-- Sección: Precios (Pricing)-->
-        <section>
+        <section id="pricing" class="bg-bg px-4 py-16 text-ink sm:px-6 sm:py-20 lg:px-8">
+            <div class="mx-auto max-w-6xl">
+                <div class="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
+                <p class="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-accent">Pricing plans</p>
+                <h2 class="font-inter text-3xl font-bold tracking-tight text-ink sm:text-4xl lg:text-5xl">Choose the plan that works for you</h2>
+                <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-muted sm:text-base">Straightforward pricing for every stage of your project. Upgrade whenever you are ready.</p>
+                </div>
 
+                <div class="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+                <article class="flex flex-col rounded-panel border border-white/10 bg-surface p-7 transition duration-200 hover:-translate-y-1 hover:border-accent/60 sm:p-8">
+                    <div>
+                    <p class="text-sm font-semibold text-ink">Básico</p>
+                    <p class="mt-2 text-sm leading-6 text-muted">For personal projects and small beginnings.</p>
+                    <div class="mt-7 flex items-end gap-1">
+                        <span class="text-4xl font-bold tracking-tight text-ink">$40</span>
+                        <span class="pb-1 text-sm text-muted">USD / repository / month</span>
+                    </div>
+                    <div class="my-7 h-px bg-white/10"></div>
+                    <p class="mb-4 text-xs font-bold uppercase tracking-wider text-muted">What's included</p>
+                    <ul class="space-y-4 text-sm text-ink">
+                        <li class="flex gap-3"><span class="font-bold text-accent">✓</span><span>1 project repository</span></li>
+                        <li class="flex gap-3"><span class="font-bold text-accent">✓</span><span>Essential project support</span></li>
+                        <li class="flex gap-3"><span class="font-bold text-accent">✓</span><span>Monthly progress summary</span></li>
+                    </ul>
+                    </div>
+                    <a href="#faq" class="mt-9 inline-flex min-h-12 items-center justify-center rounded-pill border border-white/20 px-5 text-sm font-semibold text-ink transition hover:border-accent hover:bg-accent hover:text-on-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Choose Básico</a>
+                </article>
+
+                </div>
+            </div>
         </section>
-
-
     </main>
-
-</body>
 
 
 <footer class="bg-[#27303f] text-slate-300 border-t border-slate-900">
@@ -413,5 +437,7 @@
 
   </div>
 </footer>
+
+</body>
 
 </html>
