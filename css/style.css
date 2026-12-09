@@ -228,6 +228,99 @@ nav a:first-child, nav a:hover { color: var(--color-accent); }
   display: block;          /* Elimina espacios debajo de la imagen */
 }
 
+/*Creación de carrusel*/
+/* Estilo de las tarjetas */
+.testimonial {
+    background-color: #1C2333;
+    color: white;
+    transition: background-color 0.5s, color 0.5s;
+}
 
+/* Flechas de navegación */
+.arrow-group {
+    display: none;
+    gap: 8px;
+}
+
+.arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #D6F98A;
+    border-radius: 50%;
+    color: #D6F98A;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background-color: #D6F98A;
+    color: #0D121C;
+}
+
+/* Mostrar las flechas correspondientes */
+#slide1:checked ~ div .arrows-1,
+#slide2:checked ~ div .arrows-2,
+#slide3:checked ~ div .arrows-3 {
+    display: flex;
+}
+
+/* Desplazamiento del carrusel */
+#slide1:checked ~ div .carousel-track {
+    transform: translateX(0);
+}
+
+#slide2:checked ~ div .carousel-track {
+    transform: translateX(-100%);
+}
+
+#slide3:checked ~ div .carousel-track {
+    transform: translateX(-200%);
+}
+
+/* Color verde de la tarjeta seleccionada */
+#slide1:checked ~ div .card-1,
+#slide2:checked ~ div .card-2,
+#slide3:checked ~ div .card-3 {
+    background-color: #D6F98A;
+    color: #0D121C;
+}
+
+/* Indicadores inferiores */
+.indicator {
+    width: 8px;
+    height: 6px;
+    border-radius: 999px;
+    background-color: #414957;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+/* Indicador seleccionado */
+#slide1:checked ~ div .dot-1,
+#slide2:checked ~ div .dot-2,
+#slide3:checked ~ div .dot-3 {
+    background-color: #D6F98A;
+    width: 24px;
+}
+
+/* Adaptación para computadores */
+@media (min-width: 768px) {
+
+    #slide1:checked ~ div .carousel-track {
+        transform: translateX(0);
+    }
+
+    #slide2:checked ~ div .carousel-track {
+        transform: translateX(-50%);
+    }
+
+    #slide3:checked ~ div .carousel-track {
+        transform: translateX(-50%);
+    }
+
+}
 
 

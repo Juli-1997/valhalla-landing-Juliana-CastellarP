@@ -234,7 +234,98 @@
         </section>
 
         <!-- Sección: Testimonios -->
-         <section>
+        <section id="testimonials" class="w-[88%] max-w-[1120px] mx-auto py-12">
+
+            <!-- Controles carrusel -->
+            <input type="radio" name="slider" id="slide1" class="sr-only" checked>
+            <input type="radio" name="slider" id="slide2" class="sr-only">
+            <input type="radio" name="slider" id="slide3" class="sr-only">
+
+            <!-- Encabezado -->
+            <div class="flex justify-between items-end mb-6">
+
+                <div>
+                    <span class="bg-[#D6F98A]/10 text-[#D6F98A] px-2 py-[2px] rounded-full text-[9px]">
+                        Testimonials
+                    </span>
+
+                    <h2 class="text-white text-2xl font-semibold mt-2">
+                What Our Clients Say
+            </h2>
+        </div>
+
+        <!-- Flechas de navegación -->
+        <div class="arrows">
+            <div class="arrow-group arrows-1">
+                <label for="slide3" class="arrow">←</label>
+                <label for="slide2" class="arrow">→</label>
+            </div>
+
+            <div class="arrow-group arrows-2">
+                <label for="slide1" class="arrow">←</label>
+                <label for="slide3" class="arrow">→</label>
+            </div>
+
+            <div class="arrow-group arrows-3">
+                <label for="slide2" class="arrow">←</label>
+                <label for="slide1" class="arrow">→</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carrusel -->
+    <div class="overflow-hidden">
+        <div class="carousel-track flex transition-transform duration-500 ease-in-out">
+
+            <!-- Testimonio 1 -->
+            <article class="min-w-full md:min-w-[50%] shrink-0 p-2">
+                <div class="testimonial card-1 rounded-xl p-5 h-full">
+
+                    <!-- Imagen, nombre y cargo -->
+                    <div class="flex items-center gap-3">
+                        <img src="./assets/img/mujer1.png"
+                            alt="Amelia Joseph"
+                            class="w-12 h-12 rounded-full object-cover shrink-0">
+
+                        <div>
+                            <h3 class="text-sm font-semibold">
+                                Amelia Joseph
+                            </h3>
+
+                            <p class="text-xs">
+                                Chief Manager
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Reseña de persona 1-->
+                    <p class="text-xs leading-relaxed mt-4">
+                        My vision came alive effortlessly. Their blend of
+                        casual and professional approach made the process
+                        a breeze. Creativity flowed, and the results were
+                        beyond my expectations.
+                    </p>
+                </div>
+            </article>
+
+
+
+        </div>
+
+    </div>
+
+    <!-- Indicadores inferiores -->
+    <div class="flex justify-center items-center gap-2 mt-5">
+
+        <label for="slide1" class="indicator dot-1"></label>
+        <label for="slide2" class="indicator dot-2"></label>
+        <label for="slide3" class="indicator dot-3"></label>
+
+    </div>
+
+</section>
+
 
          </section>
 
