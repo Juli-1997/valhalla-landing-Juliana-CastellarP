@@ -20,11 +20,30 @@ html {
   tab-size: 4;
 }
 
+button, input { font: inherit; 
+    margin: 0; 
+}
+
+button { text-transform: none; }
+
+/*lettering*/
+h1, h2, h3, p { margin: 0; }
+
+/*cuerpo de página*/
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-bg);
+  color: #ffffff;
+  font-family: Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
 /*quitar la linea de enlaces*/
 a { color: inherit; text-decoration: none; }
 
 /* Navegación */
-.menu {
+.main {
   width: min(100% - 76px, 1120px);
   height: 52px;
   margin: 0 auto;
