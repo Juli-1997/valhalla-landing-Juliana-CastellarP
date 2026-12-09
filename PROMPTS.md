@@ -31,7 +31,7 @@ Does my company need help with marketing advice?
 
             <span class="flex items-center justify-center w-4 h-4 shrink-0 rounded-full bg-[#D6F98A] text-[#0D121C] font-bold">
                 <span class="group-open:hidden">+</span>
-                <span class="hidden group-open:inline">−</span>
+                <span class="hidden group-open:inline">+</span>
             </span>
 
         </summary>
@@ -52,7 +52,7 @@ Does my company need help with marketing advice?
 
             <span class="flex items-center justify-center w-4 h-4 shrink-0 rounded-full bg-[#D6F98A] text-[#0D121C] font-bold">
                 <span class="group-open:hidden">+</span>
-                <span class="hidden group-open:inline">−</span>
+                <span class="hidden group-open:inline">+</span>
             </span>
 
         </summary>
@@ -73,7 +73,7 @@ Does my company need help with marketing advice?
 
             <span class="flex items-center justify-center w-4 h-4 shrink-0 rounded-full bg-[#D6F98A] text-[#0D121C] font-bold">
                 <span class="group-open:hidden">+</span>
-                <span class="hidden group-open:inline">−</span>
+                <span class="hidden group-open:inline">+</span>
             </span>
 
         </summary>
@@ -108,3 +108,5 @@ Para evitar que el contenido desplace demasiado las secciones inferiores, te rec
 De esta manera, cuando abras una pregunta, la anterior se cerrará automáticamente en los navegadores compatibles.
 
 **No utilicé alturas fijas ni mínimas**, por lo que cada respuesta ocupará únicamente el espacio que necesite su texto. Las respuestas en inglés son provisionales; puedes reemplazarlas directamente dentro de las etiquetas `<p>` por las que me vas a proporcionar.
+
+## **Prompt 2**
