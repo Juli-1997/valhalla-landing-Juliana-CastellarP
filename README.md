@@ -2,6 +2,8 @@
 
 ## Descripción del proyecto
 
+Link Page: https://juli-1997.github.io/valhalla-landing-Juliana-CastellarP/
+
 Valhalla es una startup de Medellín dedicada a la auditoría de calidad y seguridad del software para pequeñas y medianas empresas latinoamericanas.
 
 Este proyecto consiste en el desarrollo de una landing page a partir de un diseño previamente establecido, buscando representar la identidad visual de la empresa mediante una interfaz moderna, organizada y adaptable a diferentes dispositivos.
